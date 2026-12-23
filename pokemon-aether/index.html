@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Pokémon Aetheris — FireRed Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <header id="top-bar">
+      <span class="brand">POKéMON AETHERIS</span>
+      <div class="top-actions">
+        <button id="btn-sound" title="Toggle Sound">🔊</button>
+        <button id="btn-save" title="Save Game">💾</button>
+      </div>
+    </header>
+
+    <div id="screen-container">
+      <canvas id="game-canvas" width="240" height="160"></canvas>
+    </div>
+
+    <!-- Mobile & Touch Controls (also clickable on desktop) -->
+    <div id="controls">
+      <div id="dpad">
+        <button class="dpad-btn up" data-key="ArrowUp">▲</button>
+        <button class="dpad-btn left" data-key="ArrowLeft">◀</button>
+        <div class="dpad-center"></div>
+        <button class="dpad-btn right" data-key="ArrowRight">▶</button>
+        <button class="dpad-btn down" data-key="ArrowDown">▼</button>
+      </div>
+
+      <div id="menu-btns">
+        <button class="pill-btn" data-key="KeyM">MENU</button>
+      </div>
+
+      <div id="ab-btns">
+        <button class="action-btn b-btn" data-key="KeyX">B</button>
+        <button class="action-btn a-btn" data-key="KeyZ">A</button>
+      </div>
+    </div>
+
+    <footer id="hints">
+      <span>Keyboard: Arrow Keys / WASD to Move • Z / Enter = A • X / Shift = B • M = Menu</span>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+</body>
+</html>
